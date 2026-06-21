@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sidecar Memory"
+  short_description: "Token-efficient continuity across chats"
+  default_prompt: "Use $sidecar-memory to route this chat to the right project sidecar, load only the needed memory, and update thread-local continuity safely."
